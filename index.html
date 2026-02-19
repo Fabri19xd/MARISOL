@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sorpresa Romántica ✨</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Una pequeña misión del corazón 💌</h1>
+    <p class="subtitle">Resuelve las pistas para descubrir la sorpresa.</p>
+
+    <section id="challenge-box">
+      <div class="challenge" data-answer="12">
+        <h2>Pista 1</h2>
+        <p>¿Cuánto es 3 × 4?</p>
+        <input type="text" placeholder="Tu respuesta" />
+      </div>
+
+      <div class="challenge" data-answer="luna">
+        <h2>Pista 2</h2>
+        <p>Completa: “Contigo hasta la ____”.</p>
+        <input type="text" placeholder="Tu respuesta" />
+      </div>
+
+      <div class="challenge" data-answer="siempre">
+        <h2>Pista 3</h2>
+        <p>¿Qué palabra rima con “eternamente” en una promesa romántica?</p>
+        <input type="text" placeholder="Tu respuesta" />
+      </div>
+
+      <button id="check-btn">Comprobar</button>
+      <p id="feedback"></p>
+    </section>
+
+    <section id="surprise" class="hidden" aria-live="polite">
+      <h2>🎉 ¡Sorpresa desbloqueada! 🎉</h2>
+      <p>
+        Hoy te invito a una cita especial: cena, música y una carta escrita a mano.
+        Porque cada día contigo es mi parte favorita.
+      </p>
+      <p class="signature">Con amor, <span contenteditable="true">[Tu nombre]</span> ❤️</p>
+      <button id="replay-btn">Ver animación otra vez</button>
+    </section>
+
+    <canvas id="hearts" aria-hidden="true"></canvas>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
